@@ -1,0 +1,18 @@
+/.bundle/
+/vendor/bundle/
+/pkg/
+/tmp/
+/coverage/
+/.yardoc/
+/_yardoc/
+/doc/
+
+*.gem
+*.rbc
+.rspec_status
+
+# Editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
